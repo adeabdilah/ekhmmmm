@@ -278,7 +278,7 @@ window.addEventListener("DOMContentLoaded", () => {
     let rot=0;
     function rotate(){
       if(!isPaused){
-        rot+=0.004;
+        rot+=0.007;
         carouselStrip.style.transform=`translateZ(-200px) rotateY(${rot}rad)`;
       }
       carouselAnimId=requestAnimationFrame(rotate);
@@ -318,4 +318,5 @@ window.addEventListener("DOMContentLoaded", () => {
 </script>
 </body>
 </html>
+
 
